@@ -9,4 +9,5 @@
 * LTT Screwdriver <https://global.lttstore.com/products/mystery-ltt-ratcheting-screwdriver>
 * Monitor light bar 
 * 2.5"/3.5" hard drive enclosure (for example, <https://www.amazon.co.uk/UGREEN-Enclosure-Adapter-Tool-free-Lay-Flat/dp/B076X4WWZY>)
+* Arctis Nova 3 Wireless for PC <https://steelseries.com/en-gb/gaming-headsets/arctis-nova-3?color=black&connectivityType=wireless&primaryPlatform=pc>
 Any of these or a contribution to any of them would be great!
