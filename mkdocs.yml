@@ -9,7 +9,7 @@ theme:
   disable_nav_previous_next: true
   disable_footer: true
 plugins:
-  - with-pdf
+#  - with-pdf
 #  - tags
 extra_css:
   - extra/custom.css
