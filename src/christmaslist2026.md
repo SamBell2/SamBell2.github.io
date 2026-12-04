@@ -10,4 +10,5 @@
 * 2.5"/3.5" hard drive enclosure (for example, <https://www.amazon.co.uk/UGREEN-Enclosure-Adapter-Tool-free-Lay-Flat/dp/B076X4WWZY>)
 * Books! I like fantasy and adventure books the most
 * 2x ESP32-C6 <https://thepihut.com/products/seeed-xiao-esp32c6>
+* Kurkgesagt Human Era Calendar <https://shop-eu.kurzgesagt.org/collections/calendar/products/12-027-human-era-calendar>
 Any of these or a contribution to any of them would be great!
