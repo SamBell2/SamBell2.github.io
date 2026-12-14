@@ -11,5 +11,6 @@
 * Books! I like fantasy and adventure books the most
 * 2x ESP32-C6 <https://thepihut.com/products/seeed-xiao-esp32c6>
 * Kurzgesagt Human Era Calendar <https://shop-eu.kurzgesagt.org/collections/calendar/products/12-027-human-era-calendar>
-* Kurzgesagt Wormhole Mug <https://shop-eu.kurzgesagt.org/collections/accessories/products/wormhole-mug>
+* Kurzgesagt Wormhole Mug <https://shop-eu.kurzgesagt.org/collections/accessories/products/wormhole-mug>  
+
 Any of these or a contribution to any of them would be great!
